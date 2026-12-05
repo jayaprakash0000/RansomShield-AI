@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Activity, AlertTriangle, Bot, Check, ChevronRight, CircleHelp, FileText, FolderOpen, Folder, Gauge, LayoutDashboard, Menu, Play, RefreshCw, Search, Send, Settings, Shield, ShieldCheck, ShieldAlert, Sparkles, Square, Wifi, WifiOff, X, Download, Clock3, BrainCircuit, Files, Zap, ArrowUp, Trash2 } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000';
+const API = import.meta.env.VITE_API_URL || 'https://ransomshield-ai.onrender.com';
 const nav = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard, group: 'WORKSPACE' },
   { id: 'monitor', label: 'Live monitoring', icon: Activity, group: 'WORKSPACE' },
